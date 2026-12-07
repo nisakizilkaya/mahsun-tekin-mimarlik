@@ -1,0 +1,38 @@
+User-agent: *
+Allow: /
+
+# Geleneksel Arama Motorları
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Yapay Zekâ Arama ve Asistan Botları (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Site Haritası ve Yapay Zekâ Özet Dosyası
+Sitemap: https://mahsuntekinmimarlik.com/sitemap.xml
+# LLMs: https://mahsuntekinmimarlik.com/llms.txt

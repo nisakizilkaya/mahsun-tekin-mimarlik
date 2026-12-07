@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAHSUN TEKİN MİMARLIK — Adana Mimarlık, Proje Tasarımı, Anahtar Teslim İnşaat, Şantiye Yönetimi </title>
+  <meta name="description" content="Mahsun Tekin Mimarlık; Adana mimarlık, proje tasarımı, anahtar teslim inşaat ve şantiye yönetimi alanlarında modern ve işlevsel çözümler sunar." />
+  <link rel="canonical" href="https://mahsuntekinmimarlik.com/" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#FFFFFF',
+            stone: '#F6F6F4',
+            ink: '#141414',
+            muted: '#6E6E6E',
+            hairline: '#E5E5E3',
+          },
+          letterSpacing: {
+            tightest: '-0.025em',
+            tighter: '-0.02em',
+            meta: '0.09em',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Yapılandırılmış Veri (GEO & Google AI Arama Görünürlüğü İçin JSON-LD Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ArchitectureFirm",
+        "@id": "https://mahsuntekinmimarlik.com/#organization",
+        "name": "Mahsun Tekin Mimarlık",
+        "alternateName": "MAHSUN TEKİN MİMARLIK",
+        "url": "https://mahsuntekinmimarlik.com/",
+        "telephone": "+905065990311",
+        "email": "mahsuntekin111@gmail.com",
+        "description": "ADANA MİMARLIK — Proje Tasarımı, Anahtar Teslim İnşaat, Şantiye Yönetimi ve Mimari Danışmanlık Hizmetleri.",
+        "founder": {
+          "@id": "https://mahsuntekinmimarlik.com/#person"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Huzurevleri, 77155. Sk. No:4, 01360 Çukurova/Adana",
+          "addressLocality": "Çukurova",
+          "addressRegion": "Adana",
+          "postalCode": "01170",
+          "addressCountry": "TR"
+        },
+        "areaServed": [
+          "Seyhan, Adana", "Çukurova, Adana", "Yüreğir, Adana", "Sarıçam, Adana",
+          "Ceyhan, Adana", "Kozan, Adana", "İmamoğlu, Adana", "Karaisalı, Adana",
+          "Karataş, Adana", "Pozantı, Adana", "Saimbeyli, Adana", "Tufanbeyli, Adana",
+          "Feke, Adana", "Aladağ, Adana", "Yumurtalık, Adana"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/mimarmahsuntekin/",
+          "https://www.linkedin.com/in/mahsun-tekin-95794b3a8/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mahsuntekinmimarlik.com/#person",
+        "name": "Mahsun Tekin",
+        "honorificPrefix": "Mimar",
+        "jobTitle": "Kurucu Mimar",
+        "worksFor": {
+          "@id": "https://mahsuntekinmimarlik.com/#organization"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Monokrom Galeri Stilleri (Gri, Beyaz, Siyah) */
+    :root {
+      --bg-canvas: #FFFFFF;
+      --bg-stone: #F6F6F4;
+      --text-ink: #141414;
+      --text-muted: #6E6E6E;
+      --border-hairline: #E5E5E3;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-canvas);
+      color: var(--text-ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      overflow-x: hidden;
+      margin: 0;
+    }
+
+    /* Üst 1.5px İnce Sayfa Geçiş Çubuğu */
+    #top-loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 1.5px;
+      width: 0%;
+      background-color: #141414;
+      z-index: 100;
+      opacity: 0;
+      transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+
+    /* Aynı Sekmede Yumuşak Sayfa Geçiş Animasyonu */
+    .view-container {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .view-container.is-transitioning {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    /*  Yalın Mimari Buton Animasyonu */
+    .eaa-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.75rem;
+      border: 1px solid #141414;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      overflow: hidden;
+      transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+      z-index: 1;
+    }
+
+    .eaa-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: #141414;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: -1;
+    }
+
+    .eaa-btn:hover {
+      color: #FFFFFF;
+    }
+
+    .eaa-btn:hover::before {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Ters Kontrastlı (Siyah Zeminli) Buton Varyasyonu */
+    .eaa-btn-dark {
+      background-color: #141414;
+      color: #FFFFFF;
+    }
+
+    .eaa-btn-dark::before {
+      background-color: #FFFFFF;
+    }
+
+    .eaa-btn-dark:hover {
+      color: #141414;
+    }
+
+    /* Mimari Görsel Hover Yakınlaşması */
+    .arch-img-wrap {
+      overflow: hidden;
+      background-color: #F6F6F4;
+      position: relative;
+    }
+
+    .arch-img-wrap img {
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease;
+      will-change: transform;
+    }
+
+    .group:hover .arch-img-wrap img,
+    .arch-img-wrap:hover img {
+      transform: scale(1.022);
+    }
+
+    /* İnce Alt Çizgi Hover Efekti */
+    .nav-link {
+      position: relative;
+      padding-bottom: 3px;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background-color: #141414;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Sağ Üst Üç Çizgili (Hamburger) Menü Çekmecesi */
+    #menu-drawer {
+      transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.32s ease;
+    }
+
+    #menu-drawer.closed {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    #menu-drawer.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    #menu-panel {
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #menu-drawer.closed #menu-panel {
+      transform: translateX(100%);
+    }
+
+    #menu-drawer.open #menu-panel {
+      transform: translateX(0);
+    }
+
+    ::selection {
+      background-color: #141414;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink flex flex-col min-h-screen">
+
+  <!-- 1.5px Üst Geçiş Çubuğu -->
+  <div id="top-loader" aria-hidden="true"></div>
+
+  <!-- Sabit Üst Menü (Header) -->
+  <header class="sticky top-0 z-40 bg-canvas/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 h-16 sm:h-20 flex items-center justify-between">
+      
+      <!-- Sol: Mevcut Mimari Monogram Logo + Marka Tipografisi -->
+      <a href="#/" onclick="navigateTo('/')" aria-label="Mahsun Tekin Mimarlık Ana Sayfa" class="group flex items-center gap-3.5 sm:gap-4 text-ink hover:opacity-75 transition-opacity">
+        <svg class="w-8 h-8 sm:w-9 sm:h-9 shrink-0 text-ink" viewBox="0 0 100 92" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 82V24L35 46L56 24V82" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M35 32V19L63 5V29" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M56 32H90M73 32V82" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+
+        <div class="flex flex-col justify-center">
+          <span class="text-[13px] sm:text-[15px] font-normal tracking-[0.22em] uppercase text-ink leading-none">
+            MAHSUN TEKİN
+          </span>
+          <div class="flex items-center gap-2 mt-1.5">
+            <span class="h-[1px] flex-grow bg-ink/40"></span>
+            <span class="text-[8.5px] sm:text-[9.5px] font-normal tracking-[0.34em] uppercase text-muted leading-none">
+              MİMARLIK
+            </span>
+            <span class="h-[1px] flex-grow bg-ink/40"></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Sağ: Üst Üste Üç Çizgili (Hamburger) Menü Tetikleyici -->
+      <div class="flex items-center gap-6">
+        <a href="tel:+905065990311" class="hidden sm:inline-block text-[11px] uppercase tracking-meta text-muted hover:text-ink transition-colors">
+          +90 506 599 03 11
+        </a>
+
+        <button type="button" id="menu-toggle-btn" aria-label="Menüyü Aç" aria-expanded="false" class="group flex items-center gap-3 p-2 -mr-2 text-ink focus:outline-none cursor-pointer">
+          <span class="text-[11px] uppercase tracking-meta text-muted group-hover:text-ink transition-colors">MENÜ</span>
+          <!-- Üst Üste Üç Çizgi İkonu -->
+          <svg id="icon-hamburger" class="w-6 h-6 transition-transform duration-300 group-hover:scale-105" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sağdan Açılan Aynı Sekmeye Bağlı Menü Çekmecesi -->
+  <div id="menu-drawer" class="closed fixed inset-0 z-50 bg-ink/30 backdrop-blur-[2px] flex justify-end">
+    <div id="menu-panel" class="w-full max-w-md bg-canvas h-full border-l border-hairline px-8 sm:px-12 py-8 flex flex-col justify-between overflow-y-auto">
+      
+      <!-- Üst Kapatma Satırı -->
+      <div class="flex items-center justify-between border-b border-hairline pb-6">
+        <span class="text-[11px] uppercase tracking-meta text-muted">MAHSUN TEKİN MİMARLIK</span>
+        <button type="button" id="menu-close-btn" aria-label="Menüyü Kapat" class="flex items-center gap-2 text-[11px] uppercase tracking-meta text-ink hover:opacity-60 transition-opacity cursor-pointer">
+          <span>KAPAT</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- İstenen Sırayla Menü Sayfaları (Yeni sekmede açılmaz, aynı sayfada geçiş yapar) -->
+      <nav aria-label="Ana Menü" class="mb-auto pt-6 pb-8 flex flex-col space-y-5">
+        <a href="#/" onclick="handleMenuClick(event, '/')" data-nav="/" class="menu-item text-2xl sm:text-3xl font-light tracking-tighter text-ink hover:translate-x-2 transition-transform duration-300 border-b border-hairline pb-3.5">
+          Ana Sayfa
+        </a>
+        <a href="#/hizmetler" onclick="handleMenuClick(event, '/hizmetler')" data-nav="/hizmetler" class="menu-item text-2xl sm:text-3xl font-light tracking-tighter text-ink hover:translate-x-2 transition-transform duration-300 border-b border-hairline pb-3.5">
+          Hizmetler
+        </a>
+        <a href="#/hakkimizda" onclick="handleMenuClick(event, '/hakkimizda')" data-nav="/hakkimizda" class="menu-item text-2xl sm:text-3xl font-light tracking-tighter text-ink hover:translate-x-2 transition-transform duration-300 border-b border-hairline pb-3.5">
+          Hakkımızda
+        </a>
+        <a href="#/galeri" onclick="handleMenuClick(event, '/galeri')" data-nav="/galeri" class="menu-item text-2xl sm:text-3xl font-light tracking-tighter text-ink hover:translate-x-2 transition-transform duration-300 border-b border-hairline pb-3.5">
+          Galeri
+        </a>
+
+        <!-- İletişim ve Hemen Altında Telefon Numarası -->
+        <div class="pt-1">
+          <a href="#/iletisim" onclick="handleMenuClick(event, '/iletisim')" data-nav="/iletisim" class="menu-item block text-2xl sm:text-3xl font-light tracking-tighter text-ink hover:translate-x-2 transition-transform duration-300">
+            İletişim
+          </a>
+          <a href="tel:+905065990311" class="inline-flex items-center gap-2 mt-2.5 text-[14px] font-normal tracking-wide text-muted hover:text-ink transition-colors">
+            <span>Tel: +90 506 599 03 11</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Menü Alt Bilgi -->
+      <div class="pt-6 border-t border-hairline flex items-center justify-between text-[11px] uppercase tracking-meta text-muted">
+        <span>ADANA — TÜRKİYE</span>
+        <a href="https://wa.me/905065990311" target="_blank" rel="noopener noreferrer" class="text-ink hover:opacity-60 transition-opacity">
+          WhatsApp ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ana İçerik Alanı (Aynı Sekmede Dinamik Görünümler) -->
+  <main id="app-view" class="view-container flex-grow"></main>
+
+  <!-- Tüm Sekmelerin En Altında Yer Alan Sabit Alt Bilgi (Footer) -->
+  <footer class="border-t border-hairline bg-stone mt-24 sm:mt-32">
+    <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-hairline">
+        
+        <!-- 1. Kolon: Mimari Logo + Mahsun Tekin Mimarlık + Sosyal Medya & WhatsApp & Telefon -->
+        <div class="md:col-span-5 space-y-6">
+          <a href="#/" onclick="navigateTo('/')" class="inline-flex items-center gap-3.5 text-ink">
+            <svg class="w-10 h-10 shrink-0 text-ink" viewBox="0 0 100 92" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M14 82V24L35 46L56 24V82" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+              <path d="M35 32V19L63 5V29" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+              <path d="M56 32H90M73 32V82" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+            </svg>
+            <span class="text-[17px] font-normal tracking-[0.2em] uppercase text-ink">
+              MAHSUN TEKİN MİMARLIK
+            </span>
+          </a>
+
+          <!-- Altına Instagram ve LinkedIn Logoları, WhatsApp İletişim ve Telefon Numarası -->
+          <div class="flex flex-wrap items-center gap-5 pt-1">
+            <!-- Instagram Logosu -->
+            <a href="https://www.instagram.com/mimarmahsuntekin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex items-center gap-2 text-[15px] text-muted hover:text-ink transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <!-- LinkedIn Logosu -->
+            <a href="https://www.linkedin.com/in/mahsun-tekin-95794b3a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center gap-2 text-[15px] text-muted hover:text-ink transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 text-[15px] text-ink">
+            <a href="https://wa.me/905065990311" target="_blank" rel="noopener noreferrer" class="border-b border-ink pb-0.5 hover:opacity-60 transition-opacity">
+              WhatsApp İletişim
+            </a>
+            <span class="text-hairline">|</span>
+            <a href="tel:+905065990311" class="hover:opacity-60 transition-opacity">
+              +90 506 599 03 11
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Kolon: Hizmetlerimiz -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-[15px] uppercase tracking-meta text-muted font-medium">Hizmetlerimiz</h3>
+          <p class="text-[15px] text-ink leading-relaxed">
+            ADANA MİMARLIK — Proje Tasarımı, Anahtar Teslim İnşaat, Şantiye Yönetimi ve Mimari Danışmanlık Hizmetleri.
+          </p>
+        </div>
+
+        <!-- 3. Kolon: İletişim (İşyeri Adresi, Mail, Telefon Numarası) -->
+        <div class="md:col-span-3 space-y-2.5 text-[15px]">
+          <h3 class="text-[15px] uppercase tracking-meta text-muted font-medium">İletişim</h3>
+          <p class="text-ink">Huzurevleri, 77155. Sk. No:4, 01360 Çukurova/Adana</p>
+          <p>
+            <a href="mailto:mahsuntekin111@gmail.com" class="text-muted hover:text-ink transition-colors">
+              mahsuntekin111@gmail.com
+            </a>
+          </p>
+          <p>
+            <a href="tel:+905065990311" class="text-ink font-normal hover:opacity-60 transition-opacity">
+              +90 506 599 03 11
+            </a>
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px] uppercase tracking-meta text-muted">
+        <span>© 2026 MAHSUN TEKİN MİMARLIK — TÜM HAKLARI SAKLIDIR.</span>
+        <span>ADANA MİMARLIK &amp; İNŞAAT</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Uygulama Verisi ve SPA Yönlendirici Mantığı -->
+  <script>
+    /**
+     * =========================================================================
+     * PROJE VE GÖRSEL VERİTABANI
+     * Yeni görsel eklemek için aşağıdaki listeye yeni bir nesne ekleyebilir
+     * veya mevcut "coverImage" satırındaki görsel yolunu (örn: "images/proje1.jpg")
+     * değiştirebilirsiniz.
+     *
+     * KATEGORİ KODLARI:
+     * - 'uygulanmis' : Uygulanmış Projeler (Anahtar teslim inşaat & tamamlanan işler)
+     * - 'tasarimlar' : Tasarımlar (3D model görselleri ve ruhsat projeleri)
+     * - 'devam-eden' : Devam Eden Projeler (Şantiye ve proje aşamasındakiler)
+     * =========================================================================
+     */
+    const PROJECTS = [
+      {
+        id: 'proje-1',
+        category: 'uygulanmis',
+        title: 'Çukurova Müstakil Konut Uygulaması',
+        location: 'Çukurova, Adana',
+        year: '2025',
+        type: 'Uygulanmış Proje / Anahtar Teslim',
+        area: '240 m²',
+        /* GÖRSEL EKLEME ALANI 1: Uygulanmış proje fotoğrafınızı buraya ekleyin */
+        coverImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85',
+        description: 'Adana iklim verilerine uygun geniş saçaklı, doğal taş ve brüt beton dokulu anahtar teslim konut projesi.'
+      },
+      {
+        id: 'proje-2',
+        category: 'uygulanmis',
+        title: 'Seyhan Ticari Ofis ve İç Mekân',
+        location: 'Seyhan, Adana',
+        year: '2025',
+        type: 'Uygulanmış Proje / İç Mimari',
+        area: '165 m²',
+        /* GÖRSEL EKLEME ALANI 2: Uygulanmış ticari/konut görselinizi buraya ekleyin */
+        coverImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85',
+        description: 'Yalın malzeme dili ve gün ışığı kontrolü esas alınarak tamamlanan çağdaş çalışma mekânı.'
+      },
+      {
+        id: 'proje-3',
+        category: 'tasarimlar',
+        title: 'Sarıçam Villa 3D Konsept & Ruhsat Projesi',
+        location: 'Sarıçam, Adana',
+        year: '2026',
+        type: 'Tasarımlar / 3D Model & Ruhsat',
+        area: '320 m²',
+        /* GÖRSEL EKLEME ALANI 3: 3D model ve ruhsat projesi görselinizi buraya ekleyin */
+        coverImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=85',
+        description: '3D görselleştirme, mimari avan tasarım ve ruhsat projelendirme süreçleri yürütülen konut tasarımı.'
+      },
+      {
+        id: 'proje-4',
+        category: 'tasarimlar',
+        title: 'Karaisalı Doğa Evi 3D Model Çalışması',
+        location: 'Karaisalı, Adana',
+        year: '2026',
+        type: 'Tasarımlar / 3D Görselleştirme',
+        area: '145 m²',
+        /* GÖRSEL EKLEME ALANI 4: 3D model görselinizi buraya ekleyin */
+        coverImage: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1600&q=85',
+        description: 'Eğimli topografyaya oturan, ahşap ve taş birleşimli 3D mimari tasarım etüdü.'
+      },
+      {
+        id: 'proje-5',
+        category: 'devam-eden',
+        title: 'Yüreğir Karma Yapı ve Şantiye Yönetimi',
+        location: 'Yüreğir, Adana',
+        year: '2026',
+        type: 'Devam Eden Proje / Şantiye',
+        area: '850 m²',
+        /* GÖRSEL EKLEME ALANI 5: Devam eden şantiye/proje görselinizi buraya ekleyin */
+        coverImage: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=85',
+        description: 'Kaba inşaat ve şantiye yönetimi süreçleri ofisimiz tarafından sürdürülen karma kullanım projesi.'
+      }
+    ];
+
+    /* Adana'nın Tüm İlçeleri Listesi */
+    const ADANA_DISTRICTS = [
+      'Seyhan', 'Çukurova', 'Yüreğir', 'Sarıçam', 'Ceyhan',
+      'Kozan', 'İmamoğlu', 'Karaisalı', 'Karataş', 'Pozantı',
+      'Saimbeyli', 'Tufanbeyli', 'Feke', 'Aladağ', 'Yumurtalık'
+    ];
+
+    let currentFilter = 'uygulanmis';
+
+    function handleImgError(img) {
+      img.onerror = null;
+      img.src = 'https://placehold.co/1600x1000/F6F6F4/6E6E6E?text=MAHSUN+TEKIN+MIMARLIK';
+    }
+
+    /**
+     * =========================================================================
+     * 1. ANA SAYFA GÖRÜNÜMÜ (Üstten Alta İstenen Sıra + Seçili Projeler)
+     * =========================================================================
+     */
+    function renderHomeView() {
+      const filteredProjects = PROJECTS.filter(p => p.category === currentFilter);
+
+      return `
+        <!-- Üst Hero Bölümü: Üstten Alta İstenen Başlık ve Hızlı Erişim Butonları -->
+        <section class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 pt-6 sm:pt-12 pb-16 sm:pb-24 border-b border-hairline">
+          <div class="max-w-3xl mx-auto flex flex-col items-center text-center space-y-5">
+            
+              <!-- 1. Mahsun Tekin Mimarlık -->
+              <h1 class="text-2xl sm:text-4xl font-light tracking-tighter text-muted leading-[1.2]">
+                MAHSUN TEKİN MİMARLIK
+              </h1>
+
+              <!-- 2. Hayallerinizi gerçeğe dönüştürelim -->
+              <p class="text-2xl sm:text-4xl font-light text-ink tracking-tight">
+                Hayallerinizi Gerçeğe Dönüştürelim
+              </p>
+
+              <!-- 3. Hizmet Alt Başlığı --> 
+              <div class="bg-stone border-y border-hairline px-6 py-4 w-full max-w-2xl mx-auto">
+                <h2 class="text-[15px] uppercase tracking-meta text-muted font-medium mb-1.5">
+                  Hizmetlerimiz
+                </h2>
+              <p class="text-[12px] sm:text-[13px] uppercase tracking-meta text-ink/80 leading-relaxed">
+                ADANA Mimarlık — Proje Tasarımı, Anahtar Teslim İnşaat, Şantiye Yönetimi ve Mimari Danışmanlık Hizmetleri
+              </p>
+
+
+              <!-- 5. Hemen Ara & WhatsApp Butonları (Emre Arolat Tarzı Animasyonlu) -->
+              <div class=""pt-3 flex flex-wrap items-center justify-center gap-4">
+                <a href="tel:+905065990311" class="eaa-btn eaa-btn-dark">
+                  Hemen Ara
+                </a>
+                <a href="https://wa.me/905065990311?text=Merhaba%20Mahsun%20Tekin%20Mimarlık,%20proje%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="eaa-btn">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <!-- Sağ Mimari Vitrin Görseli  metnin altındaki görsel istersek sleriz-->
+            <div class="lg:col-span-5">
+              <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline">
+                <img 
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" 
+                  alt="Mahsun Tekin Mimarlık Adana" 
+                  onerror="handleImgError(this)"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kategori Seçicili Proje Vitrini: Uygulanmış Projeler / Tasarımlar / Devam Eden Projeler -->
+        <section class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 py-16 sm:py-24">
+          <div class="pb-8 border-b border-hairline flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+              <span class="text-[14px] uppercase tracking-meta text-muted block mb-1.5">PORTFOLYO</span>
+              <h2 class="text-4xl font-light tracking-tighter text-ink">Projelerimiz</h2>
+            </div>
+
+            <!-- İstenen 3 Kategori Sekmesi -->
+            <div class="flex flex-wrap items-center gap-6 text-[13px] uppercase tracking-meta">
+              <button type="button" onclick="setProjectFilter('uygulanmis')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'uygulanmis' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Uygulanmış Projeler
+              </button>
+              <button type="button" onclick="setProjectFilter('tasarimlar')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'tasarimlar' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Tasarımlar
+              </button>
+              <button type="button" onclick="setProjectFilter('devam-eden')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'devam-eden' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Devam Eden Projeler
+              </button>
+            </div>
+          </div>
+
+          <!-- Seçili Kategoriye Göre Proje Kartları -->
+          <div class="pt-12 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-14">
+            ${filteredProjects.map(project => `
+              <article class="group">
+                <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline">
+                  <img 
+                    src="${project.coverImage}" 
+                    alt="${project.title}" 
+                    onerror="handleImgError(this)"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="pt-4 mt-3 border-t border-hairline flex items-baseline justify-between gap-4">
+                  <div>
+                    <h3 class="text-[17px] font-normal tracking-tight text-ink">
+                      ${project.title}
+                    </h3>
+                    <p class="text-[12px] text-muted mt-1">
+                      ${project.location} — ${project.year}
+                    </p>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-meta text-muted px-2.5 py-1 bg-stone shrink-0">
+                    ${project.area}
+                  </span>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 2. HİZMETLER SAYFASI (#/hizmetler)
+     * - Ana Hizmet Açıklaması
+     * - Anahtar Teslim İnşaat Sekmesi (Geçmiş dönem uygulanmış proje görselleri)
+     * - Tasarımlar Sekmesi (3D model görselleri ve ruhsat projeleri)
+     * =========================================================================
+     */
+    function renderServicesView() {
+      const builtProjects = PROJECTS.filter(p => p.category === 'uygulanmis');
+      const designProjects = PROJECTS.filter(p => p.category === 'tasarimlar');
+
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 pt-12 sm:pt-16">
+          
+          <!-- Üst Hizmetlerimiz Metni -->
+          <section class="pb-14 border-b border-hairline grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-4">
+              <span class="text-[11px] uppercase tracking-meta text-muted font-medium">HİZMETLERİMİZ</span>
+              <h1 class="text-2xl sm:text-3xl font-light tracking-tighter text-ink mt-2">
+                Mimari Tasarım &amp; Uygulama
+              </h1>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-[16px] sm:text-[18px] font-light leading-[1.75] text-ink">
+                Adana'da mimarlık konut ve iş yerlerinizi estetik, konfor ve işlevsel ilkelerine bağlı kalarak modern anlayışla projeleri ele alıp gerçeğe dönüştürmek için buradayız. Adana mimarlık, inşaat, anahtar teslim ve tasarım ihtiyaçlarınız için bizimle iletişime geçin, hayallerinizi birlikte gerçeğe dönüştürelim.
+              </p>
+            </div>
+          </section>
+          
+
+          <!-- BÖLÜM A: ANAHTAR TESLİM İNŞAAT (Geçmiş Dönem Uygulanmış Proje Görselleri) -->
+          <section class="py-16 border-b border-hairline">
+            <div class="mb-10">
+              <span class="text-[11px] uppercase tracking-meta text-muted">01 / UYGULAMA</span>
+              <h2 class="text-xl sm:text-2xl font-light tracking-tighter text-ink mt-1">
+                Anahtar Teslim İnşaat
+              </h2>
+              <p class="text-[13px] text-muted mt-2">
+                Geçmiş dönemde uygulaması tamamlanan konut ve ticari yapı çalışmalarımız.
+              </p>
+            </div>
+
+            <!-- =====================================================================
+                 GÖRSEL EKLEME ALANI (ANAHTAR TESLİM İNŞAAT / UYGULANMIŞ PROJELER):
+                 Aşağıdaki <img src="..."> etiketlerindeki bağlantıyı kendi proje
+                 fotoğrafınızın yoluyla (örneğin: src="gorseller/insaat-1.jpg")
+                 değiştirerek geçmiş çalışmalarınızı kolayca ekleyebilirsiniz.
+                 ===================================================================== -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              ${builtProjects.map((item, idx) => `
+                <article class="group">
+                  <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline">
+                    <!-- BURAYA GEÇMİŞ UYGULANMIŞ PROJE GÖRSELİNİ EKLEYİN (${idx + 1}) -->
+                    <img 
+                      src="${item.coverImage}" 
+                      alt="${item.title}" 
+                      onerror="handleImgError(this)"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="pt-4 flex items-baseline justify-between">
+                    <h3 class="text-[16px] font-normal text-ink">${item.title}</h3>
+                    <span class="text-[11px] uppercase tracking-meta text-muted">${item.location}</span>
+                  </div>
+                  <p class="text-[13px] text-muted mt-1">${item.description}</p>
+                </article>
+              `).join('')}
+
+              <!-- Ekstra Görsel Slotu (İstediğiniz zaman kendi görselinizi ekleyebileceğiniz hazır kutu) -->
+              <article class="group">
+                <div class="arch-img-wrap aspect-[4/3] w-full border border-dashed border-ink/30 flex items-center justify-center bg-stone">
+                  <!-- BURAYA YENİ ANAHTAR TESLİM İNŞAAT GÖRSELİ EKLEMEK İÇİN <img> ETİKETİ KOYUN -->
+                  <div class="text-center px-6">
+                    <p class="text-[11px] uppercase tracking-meta text-muted">YENİ UYGULANMIŞ PROJE GÖRSEL ALANI</p>
+                    <p class="text-[12px] text-muted/80 mt-1">Kod içindeki açıklama satırından görsel yolu tanımlanabilir</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- BÖLÜM B: TASARIMLAR (3D Model Görselleri ve Ruhsat Projeleri) -->
+          <section class="pt-16">
+            <div class="mb-10">
+              <span class="text-[11px] uppercase tracking-meta text-muted">02 / PROJELENDİRME</span>
+              <h2 class="text-xl sm:text-2xl font-light tracking-tighter text-ink mt-1">
+                Tasarımlar (3D Model &amp; Ruhsat Projeleri)
+              </h2>
+              <p class="text-[13px] text-muted mt-2">
+                3D mimari model görselleri ve ruhsat süreçleri yürütülen proje tasarımlarımız.
+              </p>
+            </div>
+
+            <!-- =====================================================================
+                 GÖRSEL EKLEME ALANI (TASARIMLAR — 3D MODEL VE RUHSAT İŞLERİ):
+                 3D render görsellerinizi ve ruhsatını alacağınız projelerin görsellerini
+                 aşağıdaki kartların içerisindeki src="..." alanlarına ekleyebilirsiniz.
+                 ===================================================================== -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              ${designProjects.map((item, idx) => `
+                <article class="group">
+                  <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline">
+                    <!-- BURAYA 3D MODEL VEYA RUHSAT PROJESİ GÖRSELİNİ EKLEYİN (${idx + 1}) -->
+                    <img 
+                      src="${item.coverImage}" 
+                      alt="${item.title}" 
+                      onerror="handleImgError(this)"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="pt-4 flex items-baseline justify-between">
+                    <h3 class="text-[16px] font-normal text-ink">${item.title}</h3>
+                    <span class="text-[11px] uppercase tracking-meta text-muted">${item.type}</span>
+                  </div>
+                  <p class="text-[13px] text-muted mt-1">${item.description}</p>
+                </article>
+              `).join('')}
+
+              <!-- Ekstra 3D Model / Ruhsat Görsel Slotu -->
+              <article class="group">
+                <div class="arch-img-wrap aspect-[4/3] w-full border border-dashed border-ink/30 flex items-center justify-center bg-stone">
+                  <!-- BURAYA 3D MODEL VEYA RUHSAT PROJESİ GÖRSELİ EKLEMEK İÇİN <img> ETİKETİ KOYUN -->
+                  <div class="text-center px-6">
+                    <p class="text-[11px] uppercase tracking-meta text-muted">3D MODEL &amp; RUHSAT PROJESİ GÖRSEL ALANI</p>
+                    <p class="text-[12px] text-muted/80 mt-1">3D render ve ruhsat çizim görsellerinizi bu alana ekleyebilirsiniz</p>
+                  </div>
+                </div>
+              </article>
+          <!-- Adana'nın Tüm İlçeleri Hizmet Ağı -->
+          <section class="pt-16">
+            <div class="mb-8">
+              <span class="text-[11px] uppercase tracking-meta text-muted font-medium">HİZMET SUNDUĞUMUZ BÖLGELER</span>
+              <h2 class="text-xl font-light tracking-tighter text-ink mt-1">
+                Adana İlçeleri Mimarlık ve İnşaat Hizmetlerini Sunduğumuz Bölgeler
+              </h2>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
+              ${ADANA_DISTRICTS.map(district => `
+                <div class="border border-hairline bg-stone/60 px-4 py-3.5 text-[13px] text-ink hover:border-ink transition-colors">
+                  ${district} Mimarlık
+                </div>
+              `).join('')}
+            </div>
+            </div>
+          </section>
+
+        </div>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 3. HAKKIMIZDA SAYFASI (#/hakkimizda)
+     * - Hakkımızda Metni
+     * - Adana'nın Tüm İlçeleri + "Mimarlık" (Seyhan Mimarlık vb.)
+     * =========================================================================
+     */
+    function renderAboutView() {
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 pt-12 sm:pt-16">
+          
+          <!-- Üst Hakkımızda Bölümü -->
+          <section class="pb-16 border-b border-hairline grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-4">
+              <span class="text-[11px] uppercase tracking-meta text-muted font-medium">HAKKIMIZDA</span>
+              <h1 class="text-2xl sm:text-3xl font-light tracking-tighter text-ink mt-2">
+                Mahsun Tekin Mimarlık
+              </h1>
+            </div>
+            <div class="lg:col-span-8 space-y-6">
+              <p class="text-[17px] sm:text-[19px] font-light leading-[1.75] text-ink">
+                Adana mimarlık Mahsun Tekin Mimarlık olarak, Adana'nın mimarlık ve inşaat sektöründe yenilikçi ve modern çözümler sunuyoruz. Adana mimarlık deneyimimiz ve müşteri odaklı yaklaşımımızla, her projeyi özgün ve kaliteli bir şekilde hayata geçiriyoruz.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-4">
+                <a href="tel:+905065990311" class="eaa-btn eaa-btn-dark">Hemen Ara</a>
+                <a href="https://wa.me/905065990311" target="_blank" rel="noopener noreferrer" class="eaa-btn">WhatsApp İletişim</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Adana'nın Tüm İlçeleri Hizmet Ağı -->
+          <section class="pt-16">
+            <div class="mb-8">
+              <span class="text-[11px] uppercase tracking-meta text-muted font-medium">HİZMET BÖLGELERİMİZ</span>
+              <h2 class="text-xl font-light tracking-tighter text-ink mt-1">
+                Adana İlçeleri Mimarlık ve İnşaat Hizmetleri
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
+              ${ADANA_DISTRICTS.map(district => `
+                <div class="border border-hairline bg-stone/60 px-4 py-3.5 text-[13px] text-ink hover:border-ink transition-colors">
+                  ${district} Mimarlık
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+        </div>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 4. GALERİ SAYFASI (#/galeri)
+     * - Uygulanmış Projeler / Tasarımlar / Devam Eden Projeler Kategorileri
+     * =========================================================================
+     */
+    function renderGalleryView() {
+      const filtered = PROJECTS.filter(p => p.category === currentFilter);
+
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 pt-12 sm:pt-16">
+          <div class="pb-10 border-b border-hairline flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+              <span class="text-[11px] uppercase tracking-meta text-muted">ARŞİV &amp; SEÇKİ</span>
+              <h1 class="text-2xl sm:text-3xl font-light tracking-tighter text-ink mt-1">
+                Galeri
+              </h1>
+            </div>
+
+            <!-- İstenen 3 Kategori -->
+            <div class="flex flex-wrap items-center gap-6 text-[11px] uppercase tracking-meta">
+              <button type="button" onclick="setProjectFilter('uygulanmis')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'uygulanmis' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Uygulanmış Projeler (${PROJECTS.filter(p => p.category === 'uygulanmis').length})
+              </button>
+              <button type="button" onclick="setProjectFilter('tasarimlar')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'tasarimlar' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Tasarımlar (${PROJECTS.filter(p => p.category === 'tasarimlar').length})
+              </button>
+              <button type="button" onclick="setProjectFilter('devam-eden')" class="cursor-pointer pb-1.5 transition-colors ${currentFilter === 'devam-eden' ? 'text-ink border-b border-ink font-medium' : 'text-muted hover:text-ink'}">
+                Devam Eden Projeler (${PROJECTS.filter(p => p.category === 'devam-eden').length})
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            ${filtered.map(project => `
+              <article class="group">
+                <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline">
+                  <img 
+                    src="${project.coverImage}" 
+                    alt="${project.title}" 
+                    onerror="handleImgError(this)"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="pt-3.5 mt-3 border-t border-hairline">
+                  <h2 class="text-[15px] font-normal text-ink">${project.title}</h2>
+                  <p class="text-[12px] text-muted mt-0.5">${project.location} — ${project.year}</p>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 5. İLETİŞİM SAYFASI (#/iletisim)
+     * - Hemen Ara Kategorisi (Telefon Numarası + WhatsApp İletişim Numarası)
+     * - Google Map İşyeri Konumu
+     * =========================================================================
+     */
+    function renderContactView() {
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 pt-6 sm:pt-10">
+          
+          <div class="pb-6 border-b border-hairline">
+            <span class="text-[11px] uppercase tracking-meta text-muted">BİZE ULAŞIN</span>
+            <h1 class="text-2xl sm:text-3xl font-light tracking-tighter text-ink mt-1">
+              İletişim
+            </h1>
+          </div>
+
+          <!-- Hemen Ara Kategorisi (Telefon & WhatsApp) + Ofis Bilgileri -->
+          <section class="pt-6 pb-14 border-b border-hairline grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+              
+              <!-- Hemen Ara Kategorisi -->
+              <div class="bg-stone p-6 sm:p-7 border border-hairline space-y-4 w-full">
+                <h2 class="text-[11px] uppercase tracking-meta text-muted font-medium">
+                  Hemen Ara
+                </h2>
+                
+                  <div>
+                    <span class="block text-[11px] uppercase tracking-meta text-muted">Telefon Numarası</span>
+                    <a href="tel:+905065990311" class="text-xl font-normal text-ink hover:opacity-60 transition-opacity">
+                      +90 506 599 03 11
+                    </a>
+                  </div>
+                  <div>
+
+                <div class="pt-2 flex flex-wrap gap-3">
+                  <a href="tel:+905065990311" class="eaa-btn eaa-btn-dark">Hemen Ara</a>
+                  <a href="https://wa.me/905065990311" target="_blank" rel="noopener noreferrer" class="eaa-btn">WhatsApp</a>
+                </div>
+              </div>
+
+              <!-- Adres & E-Posta Bloğu (Mobilde harita bunun hemen altına gelir) -->
+              <div class="bg-stone/40 p-6 sm:p-7 border border-hairline space-y-4 text-[14px] w-full">
+                <div>
+                  <span class="block text-[11px] uppercase tracking-meta text-muted mb-1">Ofis Adresi</span>
+                  <p class="text-ink">Huzurevleri, 77155. Sk. No:4, 01360 Çukurova/Adana</p>
+                </div>
+                <div>
+                  <span class="block text-[11px] uppercase tracking-meta text-muted mb-1">E-Posta</span>
+                  <a href="mailto:mahsuntekin111@gmail.com" class="text-ink border-b border-ink pb-0.5 hover:opacity-60 transition-opacity">
+                    mahsuntekin111@gmail.com
+                  </a>
+                </div>
+              </div>
+
+          
+            </div>
+
+            <!-- Sağ Kolon: Google Map İşyeri Konumu (7/12 oranında, mobilde otomatik alta geçer) -->
+            <div class="lg:col-span-7 flex flex-col space-y-2.5">
+              <span class="block text-[11px] uppercase tracking-meta text-muted font-medium">
+                Google Map Ofis Konumu
+              </span>
+              <div class="w-full flex-grow min-h-[320px] sm:min-h-[380px] border border-hairline bg-stone overflow-hidden">
+                <iframe 
+                  title="Mahsun Tekin Mimarlık Adana Konum"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3184.5666436984525!2d35.28213710000001!3d37.0439778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15288922c9fd524d%3A0x3db80e734c3632a3!2sCengiz%20Tekin%20In%C5%9Faat!5e0!3m2!1str!2str!4v1796660856876!5m2!1str!2str"
+                  width="100%" 
+                  height="100%" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 6. AYNI SEKMELİ YÖNLENDİRİCİ (SPA ROUTER) VE MENÜ KONTROLLERİ
+     * =========================================================================
+     */
+    const menuDrawer = document.getElementById('menu-drawer');
+    const menuToggleBtn = document.getElementById('menu-toggle-btn');
+    const menuCloseBtn = document.getElementById('menu-close-btn');
+
+    function openMenu() {
+      menuDrawer.classList.remove('closed');
+      menuDrawer.classList.add('open');
+      menuToggleBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      menuDrawer.classList.remove('open');
+      menuDrawer.classList.add('closed');
+      menuToggleBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    menuToggleBtn.addEventListener('click', openMenu);
+    menuCloseBtn.addEventListener('click', closeMenu);
+    menuDrawer.addEventListener('click', (e) => {
+      if (e.target === menuDrawer) closeMenu();
+    });
+
+    function navigateTo(route) {
+      window.location.hash = '#' + route;
+    }
+
+    function handleMenuClick(event, route) {
+      event.preventDefault();
+      closeMenu();
+      if (window.location.hash === '#' + route || (route === '/' && !window.location.hash)) {
+        renderRoute(true);
+      } else {
+        navigateTo(route);
+      }
+    }
+
+    function setProjectFilter(filter) {
+      currentFilter = filter;
+      renderRoute(true);
+    }
+
+    function triggerTopLoader() {
+      const loader = document.getElementById('top-loader');
+      loader.style.opacity = '1';
+      loader.style.width = '65%';
+      setTimeout(() => {
+        loader.style.width = '100%';
+        setTimeout(() => {
+          loader.style.opacity = '0';
+          setTimeout(() => { loader.style.width = '0%'; }, 200);
+        }, 180);
+      }, 140);
+    }
+
+    function renderRoute(animate = true) {
+      const rawHash = window.location.hash.replace(/^#/, '') || '/';
+      const viewEl = document.getElementById('app-view');
+
+      const injectHtml = () => {
+        if (rawHash === '/' || rawHash === '') {
+          viewEl.innerHTML = renderHomeView();
+        } else if (rawHash === '/hizmetler') {
+          viewEl.innerHTML = renderServicesView();
+        } else if (rawHash === '/hakkimizda') {
+          viewEl.innerHTML = renderAboutView();
+        } else if (rawHash === '/galeri') {
+          viewEl.innerHTML = renderGalleryView();
+        } else if (rawHash === '/iletisim') {
+          viewEl.innerHTML = renderContactView();
+        } else {
+          viewEl.innerHTML = renderHomeView();
+        }
+      };
+
+      if (!animate) {
+        injectHtml();
+        return;
+      }
+
+      triggerTopLoader();
+      viewEl.classList.add('is-transitioning');
+
+      setTimeout(() => {
+        injectHtml();
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        requestAnimationFrame(() => {
+          viewEl.classList.remove('is-transitioning');
+        });
+      }, 210);
+    }
+
+    window.addEventListener('hashchange', () => renderRoute(true));
+    window.addEventListener('DOMContentLoaded', () => renderRoute(false));
+  </script>
+</body>
+</html>
