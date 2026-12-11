@@ -55,7 +55,10 @@
         "email": "mahsuntekin111@gmail.com",
         "description": "ADANA MİMARLIK — Proje Tasarımı, Anahtar Teslim İnşaat, Şantiye Yönetimi ve Mimari Danışmanlık Hizmetleri.",
         "founder": {
-          "@id": "https://mahsuntekinmimarlik.com/#person"
+          "@type": "Person",
+          "@id": "https://mahsuntekinmimarlik.com/#founder",
+          "name": "Mahsun Tekin",
+          "jobTitle": "Mimar"
         },
         "address": {
           "@type": "PostalAddress",
@@ -66,25 +69,118 @@
           "addressCountry": "TR"
         },
         "areaServed": [
-          "Seyhan, Adana", "Çukurova, Adana", "Yüreğir, Adana", "Sarıçam, Adana",
-          "Ceyhan, Adana", "Kozan, Adana", "İmamoğlu, Adana", "Karaisalı, Adana",
-          "Karataş, Adana", "Pozantı, Adana", "Saimbeyli, Adana", "Tufanbeyli, Adana",
-          "Feke, Adana", "Aladağ, Adana", "Yumurtalık, Adana"
+          { "@type": "AdministrativeArea", "name": "Çukurova, Adana" },
+          { "@type": "AdministrativeArea", "name": "Seyhan, Adana" },
+          { "@type": "AdministrativeArea", "name": "Yüreğir, Adana" },
+          { "@type": "AdministrativeArea", "name": "Sarıçam, Adana" },
+          { "@type": "AdministrativeArea", "name": "Ceyhan, Adana" },
+          { "@type": "AdministrativeArea", "name": "Kozan, Adana" },
+          { "@type": "AdministrativeArea", "name": "İmamoğlu, Adana" },
+          { "@type": "AdministrativeArea", "name": "Karaisalı, Adana" },
+          { "@type": "AdministrativeArea", "name": "Karataş, Adana" },
+          { "@type": "AdministrativeArea", "name": "Pozantı, Adana" },
+          { "@type": "AdministrativeArea", "name": "Yumurtalık, Adana" },
+          { "@type": "AdministrativeArea", "name": "Aladağ, Adana" },
+          { "@type": "AdministrativeArea", "name": "Feke, Adana" },
+          { "@type": "AdministrativeArea", "name": "Saimbeyli, Adana" },
+          { "@type": "AdministrativeArea", "name": "Tufanbeyli, Adana" }
         ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+905065990311",
+          "email": "mahsuntekin111@gmail.com",
+          "contactType": "customer service",
+          "availableLanguage": "Turkish"
+        },
+        "knowsAbout": [
+          "Adana Mimarlık",
+          "Proje Tasarımı",
+          "Anahtar Teslim İnşaat",
+          "Şantiye Yönetimi",
+          "3D Mimari Görselleştirme",
+          "Ruhsat Projesi",
+          "Uygulama Projesi"
+        ],
+  
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Mimarlık ve İnşaat Hizmetleri",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Adana Mimarlık",
+                "description": "Konut, villa ve ticari yapılar için estetik, konforlu ve işlevsel mimari proje çözümleri."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Proje Tasarımı",
+                "description": "Avan proje, ruhsat projesi, uygulama projesi ve 3D mimari görselleştirme çalışmaları."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Anahtar Teslim İnşaat",
+                "description": "Kaba inşaattan ince işçiliğe kadar tüm yapım süreçlerinin tek elden yürütülmesi."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Şantiye Yönetimi",
+                "description": "Saha kontrolü, maliyet ve iş programı takibi, malzeme ve taşeron koordinasyonu."
+              }
+            }
+          ]
+        },
         "sameAs": [
           "https://www.instagram.com/mimarmahsuntekin/",
           "https://www.linkedin.com/in/mahsun-tekin-95794b3a8/"
         ]
       },
       {
-        "@type": "Person",
-        "@id": "https://mahsuntekinmimarlik.com/#person",
-        "name": "Mahsun Tekin",
-        "honorificPrefix": "Mimar",
-        "jobTitle": "Kurucu Mimar",
-        "worksFor": {
+        "@type": "WebSite",
+        "@id": "https://mahsuntekinmimarlik.com/#website",
+        "url": "https://mahsuntekinmimarlik.com/",
+        "name": "Mahsun Tekin Mimarlık",
+        "inLanguage": "tr-TR",
+        "publisher": {
           "@id": "https://mahsuntekinmimarlik.com/#organization"
-        }
+        },
+        "hasPart": [
+          {
+            "@type": "WebPage",
+            "name": "Ana Sayfa",
+            "url": "https://mahsuntekinmimarlik.com/#anasayfa"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Hizmetler",
+            "url": "https://mahsuntekinmimarlik.com/#hizmetler"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Hakkımızda",
+            "url": "https://mahsuntekinmimarlik.com/#hakkimizda"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Galeri",
+            "url": "https://mahsuntekinmimarlik.com/#galeri"
+          },
+          {
+            "@type": "WebPage",
+            "name": "İletişim",
+            "url": "https://mahsuntekinmimarlik.com/#iletisim"
+          }
+        ]
       }
     ]
   }
