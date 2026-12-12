@@ -1156,12 +1156,7 @@
               </p>
             </div>
 
-            <!-- =====================================================================
-                 GÖRSEL EKLEME ALANI (ANAHTAR TESLİM İNŞAAT / UYGULANMIŞ PROJELER):
-                 Aşağıdaki <img src="..."> etiketlerindeki bağlantıyı kendi proje
-                 fotoğrafınızın yoluyla (örneğin: src="gorseller/insaat-1.jpg")
-                 değiştirerek geçmiş çalışmalarınızı kolayca ekleyebilirsiniz.
-                 ===================================================================== -->
+          
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
               ${builtProjects.map((item, idx) => `
                 <article class="group">
@@ -1181,17 +1176,7 @@
                   ${item.description ? `<p class="text-[13px] text-muted mt-1">${item.description}</p>` : ''}
                 </article>
               `).join('')}
-
-              <!-- Ekstra Görsel Slotu (İstediğiniz zaman kendi görselinizi ekleyebileceğiniz hazır kutu) -->
-              <article class="group">
-                <div class="arch-img-wrap aspect-[4/3] w-full border border-dashed border-ink/30 flex items-center justify-center bg-stone">
-                  <!-- BURAYA YENİ ANAHTAR TESLİM İNŞAAT GÖRSELİ EKLEMEK İÇİN <img> ETİKETİ KOYUN -->
-                  <div class="text-center px-6">
-                    <p class="text-[11px] uppercase tracking-meta text-muted">YENİ UYGULANMIŞ PROJE GÖRSEL ALANI</p>
-                    <p class="text-[12px] text-muted/80 mt-1">Kod içindeki açıklama satırından görsel yolu tanımlanabilir</p>
-                  </div>
-                </div>
-              </article>
+              
             </div>
           </section>
 
@@ -1207,16 +1192,11 @@
               </p>
             </div>
 
-            <!-- =====================================================================
-                 GÖRSEL EKLEME ALANI (TASARIMLAR — 3D MODEL VE RUHSAT İŞLERİ):
-                 3D render görsellerinizi ve ruhsatını alacağınız projelerin görsellerini
-                 aşağıdaki kartların içerisindeki src="..." alanlarına ekleyebilirsiniz.
-                 ===================================================================== -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
               ${designProjects.map((item, idx) => `
                 <article class="group">
                   <div class="arch-img-wrap aspect-[4/3] w-full border border-hairline" ${imgWrapAttrs(item)}>${photoBadge(item)}
-                    <!-- BURAYA 3D MODEL VEYA RUHSAT PROJESİ GÖRSELİNİ EKLEYİN (${idx + 1}) -->
+                   
                     <img 
                       src="${item.coverImage}" 
                       alt="${item.title}" 
@@ -1232,16 +1212,6 @@
                 </article>
               `).join('')}
 
-              <!-- Ekstra 3D Model / Ruhsat Görsel Slotu -->
-              <article class="group">
-                <div class="arch-img-wrap aspect-[4/3] w-full border border-dashed border-ink/30 flex items-center justify-center bg-stone">
-                  <!-- BURAYA 3D MODEL VEYA RUHSAT PROJESİ GÖRSELİ EKLEMEK İÇİN <img> ETİKETİ KOYUN -->
-                  <div class="text-center px-6">
-                    <p class="text-[11px] uppercase tracking-meta text-muted">3D MODEL &amp; RUHSAT PROJESİ GÖRSEL ALANI</p>
-                    <p class="text-[12px] text-muted/80 mt-1">3D render ve ruhsat çizim görsellerinizi bu alana ekleyebilirsiniz</p>
-                  </div>
-                </div>
-              </article>
             </div>
           </section>
 
