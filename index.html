@@ -573,64 +573,312 @@
      */
     const PROJECTS = [
       {
-        id: 'proje-1',
+        id: 'proje-u1',
         category: 'uygulanmis',
-        title: 'Çukurova Müstakil Konut Uygulaması',
-        location: 'Çukurova, Adana',
-        year: '2025',
-        type: 'Uygulanmış Proje / Anahtar Teslim',
-        area: '240 m²',
+        title: 'Tekin Apartmanı',
+        location: 'Kurttepe, Çukurova/Adana',
+        year: '2006',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
         /* GÖRSEL EKLEME ALANI 1: Uygulanmış proje fotoğrafınızı buraya ekleyin */
-        coverImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85',
-        description: 'Adana iklim verilerine uygun geniş saçaklı, doğal taş ve brüt beton dokulu anahtar teslim konut projesi.'
+        coverImage: 'tekin-apartmani-1.jpg',
+        images:  ["tekin-apartmani-1.jpg", "tekin-apartmani-2.jpg"],
       },
       {
-        id: 'proje-2',
+        id: 'proje-u2',
         category: 'uygulanmis',
-        title: 'Seyhan Ticari Ofis ve İç Mekân',
-        location: 'Seyhan, Adana',
-        year: '2025',
-        type: 'Uygulanmış Proje / İç Mimari',
-        area: '165 m²',
+        title: 'Sami Tekin Apartmanı',
+        location: 'Huzurevleri Mahallesi, Çukurova/Adana',
+        year: '2008',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
         /* GÖRSEL EKLEME ALANI 2: Uygulanmış ticari/konut görselinizi buraya ekleyin */
-        coverImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85',
-        description: 'Yalın malzeme dili ve gün ışığı kontrolü esas alınarak tamamlanan çağdaş çalışma mekânı.'
+        coverImage: 'sami-tekin-apartmani-1.jpg',
+        images: ["sami-tekin-apartmani-1.jpg", "sami-tekin-apartmani-2.jpg", "sami-tekin-apartmani-3.jpg", "sami-tekin-apartmani-4.jpg"],
+    
       },
       {
-        id: 'proje-3',
+        id: 'proje-u3',
+        category: 'uygulanmis',
+        title: 'Tekin Residance',
+        location: 'Huzurevleri Mahallesi / 80. Yıl Bulvarı, Çukurova/Adana',
+        year: '2009',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
+        coverImage: 'tekin-residance-1.jpg',
+        images: ["tekin-residance-1.jpg", "tekin-residance-2.jpg"],
+      },
+      {
+        id: 'proje-u4',
+        category: 'uygulanmis',
+        title: 'Hatun Apartmanı',
+        location: 'Kurttepe, Çukurova/Adana',
+        year: '2010',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
+        coverImage: 'hatun-apartmani-1.jpg',
+        images: ["hatun-apartmani-1.jpg", "hatun-apartmani-2.jpg", "hatun-apartmani-4.jpg"],
+      },
+      {
+        id: 'proje-u5',
+        category: 'uygulanmis',
+        title: 'Tekin 5 Apartmanı',
+        location: 'Pınar Mahallesi, Adana',
+        year: '2011',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
+        coverImage: 'tekin5-apartmani-1.jpg',
+        images: ["tekin5-apartmani-1.jpg", "tekin5-apartmani-2.jpg", "tekin5-apartmani-3.jpg", "tekin5-apartmani-4.jpg"],
+      },
+      {
+        id: 'proje-u6',
+        category: 'uygulanmis',
+        title: 'Tekin Park',
+        location: 'Gürselpaşa / İzzet Begoviç Bulvarı, Seyhan/Adana',
+        year: '2013',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'contain',
+        coverImage: 'tekinpark-1.jpg',
+        images: ["tekinpark-1.jpg", "tekinpark-2.jpg", "tekinpark-3.jpg", "tekinpark-4.jpg", "tekinpark-5.jpg", "tekinpark-6.jpg"],
+      },
+       {
+        id: 'proje-u7',
+        category: 'uygulanmis',
+        title: 'Altunhisar Sitesi',
+        location: 'Gürselpaşa / Aliye İzzet Begoviç Bulvarı, Seyhan/Adana',
+        year: '2015',
+        type: 'Uygulanmış Proje / Konut',
+        fit: 'cover',
+        coverImage: 'altunhisar-1.jpg',
+        images: ["altunhisar-1.jpg", "altunhisar-2.jpg", "altunhisar-3.jpg", "altunhisar-4.jpg", "altunhisar-5.jpg", "altunhisar-6.jpg"],
+      },
+       {
+        id: 'proje-u8',
+        category: 'uygulanmis',
+        title: '30.000 m² Fabrika Projesi',
+        location: 'Germencik, Aydın',
+        year: '2018',
+        type: 'Uygulanmış Proje / Sanayi',
+        area: '30.000 m²',
+        fit: 'cover',
+        coverImage: 'fabrika-projesi.jpg',
+        images: ["fabrika-projesi.jpg"],
+      },  
+     {
+        id: 'proje-t1',
         category: 'tasarimlar',
-        title: 'Sarıçam Villa 3D Konsept & Ruhsat Projesi',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-1.jpg',
+        images: ["tasarim-1.jpg"],
+      },
+      {
+        id: 'proje-t2',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-3.jpg',
+        images: ["tasarim-3.jpg"],
+      },
+      {
+        id: 'proje-t3',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-4.jpg',
+        images: ["tasarim-4.jpg"],
+      },
+      {
+        id: 'proje-t4',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-5.jpg',
+        images: ["tasarim-5.jpg"],
+      },
+      {
+        id: 'proje-t5',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-6.jpg',
+        images: ["tasarim-6.jpg"],
+      },
+      {
+        id: 'proje-t6',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-7.jpg',
+        images: ["tasarim-7.jpg"],
+      },
+      {
+        id: 'proje-t7',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-8.jpg',
+        images: ["tasarim-8.jpg"],
+      },
+      {
+        id: 'proje-t8',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-9.jpg',
+        images: ["tasarim-9.jpg"],
+      },
+      {
+        id: 'proje-t9',
+        category: 'tasarimlar',
+        title: 'Villa Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-10.jpg',
+        images: ["tasarim-10.jpg"],
+      },
+      {
+        id: 'proje-t10',
+        category: 'tasarimlar',
+        title: 'Villa Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-11.jpg',
+        images: ["tasarim-11.jpg"],
+      },
+      {
+        id: 'proje-t11',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-12.jpg',
+        images: ["tasarim-12.jpg"],
+      },
+      {
+        id: 'proje-t12',
+        category: 'tasarimlar',
+        title: 'Villa Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-13.jpg',
+        images: ["tasarim-13.jpg"],
+      },
+      {
+        id: 'proje-t13',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-14.jpg',
+        images: ["tasarim-14.jpg"],
+      },
+      {
+        id: 'proje-t14',
+        category: 'tasarimlar',
+        title: 'Apartman Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-15.jpg',
+        images: ["tasarim-15.jpg"],
+      },
+      {
+        id: 'proje-t15',
+        category: 'tasarimlar',
+        title: 'Villa Tasarım',
+        year: '2026',
+        type: 'Tasarımlar',
+        fit: 'cover',
+        coverImage: 'tasarim-16.jpg',
+        images: ["tasarim-16.jpg"],
+      },
+      {
+        id: 'proje-d1',
+        category: 'devam-eden',
+        title: 'Seyhan Villa Projesi',
+        location: 'Seyhan, Adana',
+        year: '2026',
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'seyhan-villa-1.jpg',
+        images: ["seyhan-villa-1.jpg"],
+      },
+      {
+        id: 'proje-d2',
+        category: 'devam-eden',
+        title: 'Sarıçam Villa Projesi',
         location: 'Sarıçam, Adana',
         year: '2026',
-        type: 'Tasarımlar / 3D Model & Ruhsat',
-        area: '320 m²',
-        /* GÖRSEL EKLEME ALANI 3: 3D model ve ruhsat projesi görselinizi buraya ekleyin */
-        coverImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=85',
-        description: '3D görselleştirme, mimari avan tasarım ve ruhsat projelendirme süreçleri yürütülen konut tasarımı.'
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'saricam-carkipare-1.jpg',
+        images: ["saricam-carkipare-1.jpg"],
       },
       {
-        id: 'proje-4',
-        category: 'tasarimlar',
-        title: 'Karaisalı Doğa Evi 3D Model Çalışması',
-        location: 'Karaisalı, Adana',
-        year: '2026',
-        type: 'Tasarımlar / 3D Görselleştirme',
-        area: '145 m²',
-        /* GÖRSEL EKLEME ALANI 4: 3D model görselinizi buraya ekleyin */
-        coverImage: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1600&q=85',
-        description: 'Eğimli topografyaya oturan, ahşap ve taş birleşimli 3D mimari tasarım etüdü.'
-      },
-      {
-        id: 'proje-5',
+        id: 'proje-d3',
         category: 'devam-eden',
-        title: 'Yüreğir Karma Yapı ve Şantiye Yönetimi',
-        location: 'Yüreğir, Adana',
+        title: 'Sarıçam Villa Projesi',
+        location: 'Sarıçam, Adana',
         year: '2026',
-        type: 'Devam Eden Proje / Şantiye',
-        area: '850 m²',
-        /* GÖRSEL EKLEME ALANI 5: Devam eden şantiye/proje görselinizi buraya ekleyin */
-        coverImage: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=85',
-        description: 'Kaba inşaat ve şantiye yönetimi süreçleri ofisimiz tarafından sürdürülen karma kullanım projesi.'
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'saricam-carkipare-2.jpg',
+        images: ["saricam-carkipare-2.jpg"],
+      },
+      {
+        id: 'proje-d4',
+        category: 'devam-eden',
+        title: 'Çukurova Apartman Projesi',
+        location: 'Çukurova, Adana',
+        year: '2026',
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'cukurova-esentepe-1.jpg',
+        images: ["cukurova-esentepe-1.jpg", "cukurova-esentepe-2.jpg", "cukurova-esentepe-3.jpg", "cukurova-esentepe-4.jpg"],
+      },
+      {
+        id: 'proje-d5',
+        category: 'devam-eden',
+        title: 'Seyhan Apartman Projesi',
+        location: 'Seyhan, Adana',
+        year: '2026',
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'seyhan-midik-1.jpg',
+        images: ["seyhan-midik-1.jpg", "seyhan-midik-2.jpg", "seyhan-midik-3.jpg"],
+      },
+      {
+        id: 'proje-d6',
+        category: 'devam-eden',
+        title: 'Seyhan Apartman Projesi',
+        location: 'Seyhan, Adana',
+        year: '2026',
+        type: 'Devam Eden Proje',
+        fit: 'cover',
+        coverImage: 'seyhan-midik-4.jpg',
+        images: ["seyhan-midik-4.jpg", "seyhan-midik-5.jpg", "seyhan-midik-6.jpg"],
       }
     ];
 
@@ -642,12 +890,81 @@
     ];
 
     let currentFilter = 'uygulanmis';
+   
+    /* Konum satırı: il / ilçe / mahalle varsa etiketli gösterir, yoksa eski konum — yıl biçimi */
+    function metaLine(p) {
+      if (p.il) {
+        return `İl: ${p.il} · İlçe: ${p.ilce} · Mahalle: ${p.mahalle}`;
+      }
+      return p.year ? `${p.location} — ${p.year}` : p.location;
+    }
+
+    /* Sağ üstteki rozet: bina alanı varsa o, yoksa tapu alanı */
+    function areaBadge(p) {
+      if (p.area) return p.area;
+      return p.tapuAlani ? `Tapu ${p.tapuAlani}` : '';
+    }
+
+    /* Kart yardımcıları: çok fotoğraflı projelerde tıklayınca galeri penceresi açılır */
+    function imgFit(p) { return p.fit === 'contain' ? 'object-contain' : 'object-cover'; }
+    function imgWrapAttrs(p) {
+      return (p.images && p.images.length > 1) ? `onclick="openProjectModal('${p.id}')" style="cursor:zoom-in"` : '';
+    }
+    function photoBadge(p) {
+      return (p.images && p.images.length > 1)
+        ? `<span class="absolute z-10 right-3 bottom-3 text-[10px] uppercase tracking-meta bg-canvas/90 text-ink px-2.5 py-1 border border-hairline pointer-events-none">${p.images.length} Fotoğraf</span>`
+        : '';
+    }
+
+    /* Proje Galeri Penceresi (Modal) */
+    let modalImages = [];
+    let modalIndex = 0;
+    function openProjectModal(id) {
+      const p = PROJECTS.find(x => x.id === id);
+      if (!p) return;
+      modalImages = (p.images && p.images.length) ? p.images : [p.coverImage];
+      modalIndex = 0;
+      document.getElementById('modal-tag').textContent = p.type + (p.year ? ' — ' + p.year : '');
+      document.getElementById('modal-title').textContent = p.title + ' · ' + p.location;
+      document.getElementById('modal-thumbs').innerHTML = modalImages.map((src, i) => `
+        <button type="button" onclick="setModalImage(${i})" aria-label="Fotoğraf ${i + 1}" class="shrink-0 w-14 h-14 border border-hairline bg-stone overflow-hidden cursor-pointer">
+          <img src="${src}" alt="" class="w-full h-full object-cover" />
+        </button>`).join('');
+      showModalImage();
+      document.getElementById('project-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function showModalImage() {
+      const img = document.getElementById('modal-img');
+      img.src = modalImages[modalIndex];
+      document.getElementById('modal-counter').textContent = `${modalIndex + 1} / ${modalImages.length}`;
+      document.querySelectorAll('#modal-thumbs button').forEach((b, i) => {
+        b.style.outline = i === modalIndex ? '2px solid #141414' : 'none';
+      });
+    }
+    function setModalImage(i) { modalIndex = i; showModalImage(); }
+    function changeModalImage(step) {
+      modalIndex = (modalIndex + step + modalImages.length) % modalImages.length;
+      showModalImage();
+    }
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('project-modal').classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeProjectModal();
+      if (e.key === 'ArrowLeft') changeModalImage(-1);
+      if (e.key === 'ArrowRight') changeModalImage(1);
+    });
+    document.getElementById('project-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'project-modal') closeProjectModal();
+    });
 
     function handleImgError(img) {
       img.onerror = null;
       img.src = 'https://placehold.co/1600x1000/F6F6F4/6E6E6E?text=MAHSUN+TEKIN+MIMARLIK';
     }
-
     /**
      * =========================================================================
      * 1. ANA SAYFA GÖRÜNÜMÜ (Üstten Alta İstenen Sıra + Seçili Projeler)
